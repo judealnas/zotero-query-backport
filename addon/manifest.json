@@ -1,0 +1,14 @@
+{
+  "manifest_version": 2,
+  "name": "Zotero Query Backport (experimental)",
+  "version": "0.1.1",
+  "description": "Backport upstream text queries to Zotero 10 Quick Search.",
+  "applications": {
+    "zotero": {
+      "id": "query-backport@example.invalid",
+      "update_url": "https://example.invalid/zotero-query-backport/updates.json",
+      "strict_min_version": "10.0",
+      "strict_max_version": "10.0.*"
+    }
+  }
+}
